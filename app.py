@@ -170,6 +170,7 @@ with how_tab:
 4. `score.py` (the only file that reads the answer key) measures recall, precision, false alarms on
    look-alikes, hallucinated findings (claims that match nothing), misquoted evidence values and cost.
 
-**Easy vs hard:** easy errors are big and the commentary uses fixed wording; hard errors sit just above
-rounding, reports can hold two errors, and the commentary is phrased in varied ways.
+**Levels:** easy errors are big and the commentary uses fixed wording; hard errors are 1-3% off,
+reports can hold two errors, and the commentary is phrased in varied ways; expert errors sit barely
+above rounding, with about two look-alikes per report right at the rounding tolerance.
 """)
