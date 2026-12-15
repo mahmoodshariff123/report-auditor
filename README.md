@@ -10,7 +10,7 @@ Report Auditor is a benchmark that answers that with numbers. It writes syntheti
 | **Claude, reading** | Claude reviews the report on its own (Claude Haiku 5.5 for the main run, Claude Opus 5.5 for a pilot). |
 | **Claude + calculator** | The *same* prompt plus one tool: a safe calculator. Nothing else changes, so any difference comes from the tool. |
 
-**Live demo:** <!-- DEMO_URL --> (replays saved runs; it never calls the API)
+**Live demo:** [report-auditor-shariff.streamlit.app](https://report-auditor-shariff.streamlit.app) (replays saved runs; it never calls the API)
 
 ![The demo: scores and recall chart for the Claude Haiku 5.5 run](docs/demo.png)
 
